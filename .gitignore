@@ -1,0 +1,74 @@
+## =========================
+## Visual Studio / .NET
+## =========================
+
+# Build outputs
+bin/
+obj/
+
+# Visual Studio user files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Rider / JetBrains
+.idea/
+
+## =========================
+## ASP.NET Core config
+## =========================
+
+# Ignore ALL appsettings (se envían por privado)
+appsettings.json
+appsettings.*.json
+
+## =========================
+## Logs
+## =========================
+
+*.log
+
+## =========================
+## NuGet
+## =========================
+
+packages/
+*.nupkg
+*.snupkg
+.nuget/
+
+## =========================
+## Testing / Coverage
+## =========================
+
+TestResults/
+coverage/
+coverage.cobertura.xml
+*.coverage
+*.coveragexml
+
+## =========================
+## Publish
+## =========================
+
+publish/
+wwwroot/
+
+## =========================
+## Environment variables
+## =========================
+
+.env
+.env.*
+
+## =========================
+## OS files
+## =========================
+
+.DS_Store
+Thumbs.db
